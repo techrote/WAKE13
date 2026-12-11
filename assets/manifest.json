@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "techrote/entsta-maps",
+    "commit": "948e30e4b10892b59e7ea07709ff48aeee9af4a7",
+    "tree": "878f25bdffb69be94b29cf82f3b98c0c14563c9e"
+  },
+  "status": "experimental local intake; not redistributable runtime qualification",
+  "assets": [
+    {
+      "id": "yard",
+      "path": "batches/ongoing-concepts/2026-12-11T1300Z-white-keel-yard/es-018-the-white-keel-yard.png",
+      "git_blob": "4e15aa33b17e7414382ae316daa03446d3fdb475",
+      "bytes": 3642711,
+      "width": 1672,
+      "height": 941,
+      "stage": "concept-composite",
+      "local": "assets/local/yard.png"
+    },
+    {
+      "id": "aperture",
+      "path": "batches/ongoing-concepts/2026-12-11T1000Z-quiet-aperture/es-015-the-quiet-aperture.png",
+      "git_blob": "b9002a52160a3700402f00602b71f8ab5340455b",
+      "bytes": 2806872,
+      "width": 1774,
+      "height": 887,
+      "stage": "concept-composite",
+      "local": "assets/local/aperture.png"
+    },
+    {
+      "id": "cartographer",
+      "path": "batches/ongoing-concepts/2026-12-11T1200Z-cartographers-wake/es-017-the-cartographers-wake.png",
+      "git_blob": "f6cf710983fbca4777ac88a328c0fc6f90511440",
+      "bytes": 2808769,
+      "width": 1752,
+      "height": 897,
+      "stage": "concept-composite",
+      "local": "assets/local/cartographer.png"
+    },
+    {
+      "id": "archive",
+      "path": "batches/ongoing-concepts/2026-12-11T0000Z-null-archive/es-005-null-archive.png",
+      "git_blob": "706877a3719e717da023589e4839de822657de13",
+      "bytes": 2429375,
+      "width": 1536,
+      "height": 1024,
+      "stage": "concept-composite",
+      "local": "assets/local/archive.png"
+    },
+    {
+      "id": "filter_amber",
+      "path": "experiments/layer-separation/2026-12-11T1220Z-cartographers-wake-tripod/tripod-donor.rgba.png",
+      "git_blob": "8ccccda78f67d444e668045a8e801664c0500180",
+      "bytes": 160073,
+      "width": 1754,
+      "height": 897,
+      "stage": "experimental-rgba",
+      "local": "assets/local/filter_amber.png"
+    },
+    {
+      "id": "filter_smoke",
+      "path": "experiments/layer-variations/2026-12-11T1240Z-cartographers-wake-smoke-filter/tripod-smoke.rgba.png",
+      "git_blob": "f3909f88e5da0800d9fdecdd7cdb4ccc686d7430",
+      "bytes": 113633,
+      "width": 1754,
+      "height": 897,
+      "stage": "experimental-rgba",
+      "local": "assets/local/filter_smoke.png"
+    }
+  ]
+}

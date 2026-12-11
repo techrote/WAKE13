@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "null_archive_reference",
+  "start": "yard",
+  "status": "provisional navigation and layer-swap reference; not authored spatial continuity",
+  "views": [
+    {
+      "id": "yard",
+      "title": "The White Keel Yard",
+      "asset": "yard",
+      "description": "Survey the exterior maintenance yard.",
+      "exits": [
+        {
+          "to": "aperture",
+          "label": "Receiver district"
+        }
+      ]
+    },
+    {
+      "id": "aperture",
+      "title": "The Quiet Aperture",
+      "asset": "aperture",
+      "description": "Examine the receiver bowl.",
+      "exits": [
+        {
+          "to": "yard",
+          "label": "Return to yard"
+        },
+        {
+          "to": "cartographer",
+          "label": "Optical archive"
+        }
+      ]
+    },
+    {
+      "id": "cartographer",
+      "title": "The Cartographer’s Wake",
+      "asset": "cartographer",
+      "description": "Inspect an experimental optical instrument on an independent layer.",
+      "exits": [
+        {
+          "to": "aperture",
+          "label": "Return to receiver"
+        },
+        {
+          "to": "archive",
+          "label": "Archive approach"
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "title": "The Null Archive",
+      "asset": "archive",
+      "description": "Survey the sealed archive. Future drone transition boundary.",
+      "exits": [
+        {
+          "to": "cartographer",
+          "label": "Return to optical archive"
+        }
+      ]
+    }
+  ]
+}

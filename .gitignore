@@ -1,0 +1,13 @@
+.godot/
+.import/
+assets/local/
+_local/
+private/
+build/
+dist/
+*.tmp
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*
